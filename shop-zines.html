@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zines — Southern Fruit</title>
+  <meta name="claude:search" content="The shop for Southern Fruit, a zine series: buy the four zines and pin-back buttons with Southern queer phrases in eight colors, add them to a bag, and see a subtotal. Pages show a big product picture with arrows, color dots and a grid of every button.">
+  <link rel="icon" href="assets/icons/peach-color.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-shop="zines">
+  <div class="volume shop-frame">
+    <nav aria-label="Volumes">
+      <ul class="menu">
+        <li><a class="fruit" href="volume-1.html" data-volume="1" aria-label="Volume One">
+          <img class="gray" src="assets/icons/peach.png" alt="">
+          <img class="color" src="assets/icons/peach-color.png" alt="">
+        </a></li>
+        <li><a class="fruit" href="volume-2.html" data-volume="2" aria-label="Volume Two">
+          <img class="gray" src="assets/icons/banana.png" alt="">
+          <img class="color" src="assets/icons/banana-color.png" alt="">
+        </a></li>
+        <li><a class="fruit" href="volume-3.html" data-volume="3" aria-label="Volume Three">
+          <img class="gray" src="assets/icons/kiwi.png" alt="">
+          <img class="color" src="assets/icons/kiwi-color.png" alt="">
+        </a></li>
+        <li><a class="fruit" href="volume-4.html" data-volume="4" aria-label="Volume Four">
+          <img class="gray" src="assets/icons/orange.png" alt="">
+          <img class="color" src="assets/icons/orange-color.png" alt="">
+        </a></li>
+      </ul>
+    </nav>
+
+    <main class="shop-main">
+      <section class="product">
+        <div class="viewer shop-viewer">
+          <div class="viewer-row">
+            <button class="arrow prev" type="button" aria-label="Previous page"></button>
+            <div class="stage" aria-live="polite"></div>
+            <button class="arrow next" type="button" aria-label="Next page"></button>
+          </div>
+          <p class="counter"></p>
+        </div>
+        <div class="product-info">
+          <h1 class="product-name">Volume One</h1>
+          <p class="product-sub"></p>
+          <p class="product-meta">5.5 × 8.5 in zine · <span data-price="zine"></span></p>
+          <button class="buy add-one" type="button">Add to bag</button>
+          <a class="read-link" href="volume-1.html">Read the whole thing online</a>
+        </div>
+      </section>
+      <div class="zine-thumbs" role="group" aria-label="Pick a volume"></div>
+
+      <section class="deals" aria-label="Bundle">
+        <div class="deal bundle">
+          <div class="bundle-fan" aria-hidden="true">
+            <img src="assets/shop/cover-vol1.jpg" alt=""><img src="assets/shop/cover-vol2.jpg" alt=""><img src="assets/shop/cover-vol3.jpg" alt=""><img src="assets/shop/cover-vol4.jpg" alt="">
+          </div>
+          <div>
+            <h2>All four zines</h2>
+            <p>Volumes One to Four. <span data-price="zineBundle"></span></p>
+            <button class="buy add-bundle" type="button">Add the bundle</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot-title">
+      <a href="index.html" aria-label="Southern Fruit — home">
+        <img src="assets/title.png" alt="Southern Fruit" width="3200" height="591">
+      </a>
+    </footer>
+  </div>
+
+  <script src="js/zines.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

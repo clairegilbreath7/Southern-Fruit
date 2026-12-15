@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Volume Three — Southern Fruit</title>
+  <meta name="claude:search" content="A multi-page zine website for Southern Fruit, a queer identity exploration. Visitors click one of four fruit drawings (peach, banana, kiwi, orange); the fruit turns its volume color, zooms, floods the screen, and the zine opens as a long scrolling read, spread by spread, with a fruit menu on the left. The shop has a click-through flipbook of each zine.">
+  <link rel="icon" href="assets/icons/kiwi-color.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-volume="3">
+  <div class="volume">
+
+    <nav aria-label="Volumes">
+      <ul class="menu">
+        <li><a class="fruit" href="volume-1.html" data-volume="1" aria-label="Volume One">
+          <img class="gray" src="assets/icons/peach.png" alt="">
+          <img class="color" src="assets/icons/peach-color.png" alt="">
+        </a></li>
+        <li><a class="fruit" href="volume-2.html" data-volume="2" aria-label="Volume Two">
+          <img class="gray" src="assets/icons/banana.png" alt="">
+          <img class="color" src="assets/icons/banana-color.png" alt="">
+        </a></li>
+        <li><a class="fruit" href="volume-3.html" data-volume="3" aria-label="Volume Three">
+          <img class="gray" src="assets/icons/kiwi.png" alt="">
+          <img class="color" src="assets/icons/kiwi-color.png" alt="">
+        </a></li>
+        <li><a class="fruit" href="volume-4.html" data-volume="4" aria-label="Volume Four">
+          <img class="gray" src="assets/icons/orange.png" alt="">
+          <img class="color" src="assets/icons/orange-color.png" alt="">
+        </a></li>
+      </ul>
+    </nav>
+
+    <main class="read" aria-label="Volume Three"></main>
+
+    <footer class="foot-title">
+      <a href="index.html" aria-label="Southern Fruit — home">
+        <img src="assets/title.png" alt="Southern Fruit" width="3200" height="591">
+      </a>
+    </footer>
+  </div>
+
+  <script src="js/zines.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>
